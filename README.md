@@ -236,6 +236,3 @@ nextplay-ai/
 
 ---
 
-## 📄 License
-
-MIT — Built with ⚡ by NextPlay AI
